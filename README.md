@@ -5,9 +5,9 @@ Hi, I'm **Shardul**, a full-stack developer based in Leeds, UK.
 🔭 Building **Deckmap**, a notes canvas beside an AI-generated map of your slides<br>
 💼 Previously a **Senior Software Engineer at GlobalLogic**, with 3+ years in React, TypeScript and Node.js<br>
 🎓 MSc Advanced Computer Science, Newcastle University (**Distinction**)<br>
-🌱 Learning Django<br>
+🌱 Learning Go<br>
 💬 Ask me about running ML in the browser<br>
-📫 Open to full-stack and frontend roles in the UK
+📫 Open to full-stack roles in the UK
 
 ## 🌐 Connect
 
