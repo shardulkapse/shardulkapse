@@ -13,8 +13,8 @@ Hi, I'm **Shardul**, a full-stack developer based in Leeds, UK.
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shardulkapse989@gmail.com)
 <!-- Put your LinkedIn address in the next line, then move it out of this comment:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-HANDLE)
 -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shardul-kapse-979a54204/)
 
 ## 🚀 Projects
 
