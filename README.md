@@ -20,9 +20,9 @@ Hi, I'm **Shardul**, a full-stack developer based in Leeds, UK.
 
 | Project | What it does | Built with |
 |---|---|---|
+| **[Deckmap](https://github.com/shardulkapse/deckmap)**<br>[Live demo](https://deckmap.vercel.app/sample) | Turns a PDF into an AI-generated map beside a freeform notes canvas. Each point links back to its slide, and figures that contradict each other get flagged. | Next.js, TypeScript, Django, PostgreSQL, Gemini |
 | **[Browser Proctoring](https://github.com/shardulkapse/objectdetection)**<br>[Live demo](https://objectdetection-six.vercel.app) | Tracks gaze and spots phones through the webcam, entirely in the browser. The idea became the proctored testing module in GlobalLogic's learning platform. | Next.js, TypeScript, TensorFlow.js |
 | **[Pathfinder](https://github.com/shardulkapse/pathfinder)**<br>[Live demo](https://pathfinder-pink.vercel.app) | Draw a maze and compare how Dijkstra, A* and Jump Point Search solve it. | React, Redux, JavaScript |
-| **[iKYEM MRP](https://github.com/shardulkapse/iKYEM-MRP)** | Runs production, stock, orders and pay for a cricket ball factory. I designed the system and built it with Claude Code. | Next.js, TypeScript, PostgreSQL, Drizzle |
 
 ## 💻 Tech Stack
 
